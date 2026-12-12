@@ -50,6 +50,7 @@
     .grid-container {
   display: grid;
   grid-template-areas:
+       'navbar'
     'h2'
     'img'
     'p'
@@ -58,10 +59,11 @@
   background-color: white;
   gap: 10px;  
          @media (min-width: 600px) {
-  .h2 {grid-area: 1 / span 1;}
-  .img {grid-area: 2 / span 1;}
-  .p {grid-area: 3 / span 1;}
-  .footer {grid-area: 4 / span 1;}
+  .navbar {grid-area 1/ span 6;}
+  .h2 {grid-area: 2 / span 6;}
+  .img {grid-area: 3 / span 6;}
+  .p {grid-area: 4 / span 6;}
+  .footer {grid-area: 5 / span 6;}
   
 }
 }     
@@ -72,6 +74,7 @@
    </head>
    <!-- Inserting the content for the page-->
     <body>
+         <div class="grid-container">
          <nav class="navbar" style="background-color: black;">
         <h3 style="color: aquamarine;">Main Menu</h3>
         <a href="homepage1.html"> &#127968 Home</a>
@@ -82,7 +85,7 @@
         <a href="about.html">  &#129335 About </a>
         <a href="quiz.html">  &#129300 Quiz </a>
     </nav>  
-         <div class="grid-container">
+         
       <h2 style="color: white;">Research on HTML and CSS</h2>
       <img style ="background-color: darkgreen;" src="https://miro.medium.com/1*lJ32Bl-lHWmNMUSiSq17gQ.png" width="300" height="200">  
       <p> The purpose of this project is to analyze the website HTML structures, the content and CSS responsive design and development 
