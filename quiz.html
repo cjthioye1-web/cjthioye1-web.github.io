@@ -1,2 +1,176 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="Student research project about HTML, CSS, responsive design, and accessibility."><title>Self-assessment Quiz</title><link rel="stylesheet" href="tryme.css"></head><body><nav class="navbar" aria-label="Main navigation"><a class="brand" href="homepage1.html">Web Design Research</a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-menu">Menu</button><div id="main-menu" class="nav-links"><a href="homepage1.html">Home</a><a href="keyterms.html">Key Terms</a><a href="topic1.html">HTML</a><a href="topic2.html">CSS</a><a href="References.html">Resources</a><a href="about.html">About</a><a href="quiz.html">Quiz</a></div></nav><main class="container"><section class="quiz-container"><h1>Self-assessment Quiz</h1><div class="quiz-meta"><span id="timer">Elapsed time: 00:00</span><span>Passing score: 70%</span></div><form id="quizForm" novalidate>
-<fieldset class="question" data-question="q1"><legend>1. What does HTML stand for?</legend><label><input type="radio" name="q1" value="a"> HyperText Markup Language</label><label><input type="radio" name="q1" value="b"> High Tech Modern Language</label><label><input type="radio" name="q1" value="c"> Hyperlink Text Management Language</label><label><input type="radio" name="q1" value="d"> Home Tool Markup Language</label><p class="question-score" aria-live="polite"></p></fieldset><fieldset class="question" data-question="q2"><legend>2. What is metadata?</legend><label><input type="radio" name="q2" value="a"> A password</label><label><input type="radio" name="q2" value="b"> A storage device</label><label><input type="radio" name="q2" value="c"> Data that describes other data</label><label><input type="radio" name="q2" value="d"> Unnecessary information</label><p class="question-score" aria-live="polite"></p></fieldset><fieldset class="question" data-question="q3"><legend>3. How does an id differ from a class?</legend><label><input type="radio" name="q3" value="a"> An id should be unique on a page</label><label><input type="radio" name="q3" value="b"> A class must be unique</label><label><input type="radio" name="q3" value="c"> An id applies to several pages</label><label><input type="radio" name="q3" value="d"> An id has lower CSS specificity</label><p class="question-score" aria-live="polite"></p></fieldset><div class="question" data-question="q4"><label for="q4"><strong>4. By analogy, HTML acts as the _____ of the human body.</strong></label><input type="text" id="q4" name="q4" autocomplete="off"><p class="question-score" aria-live="polite"></p></div><div class="question" data-question="q5"><label for="q5"><strong>5. By analogy, CSS acts as the _____ of the human body.</strong></label><input type="text" id="q5" name="q5" autocomplete="off"><p class="question-score" aria-live="polite"></p></div><fieldset class="question" data-question="q6"><legend>6. What is a purpose of semantic HTML?</legend><label><input type="radio" name="q6" value="a"> Control visual appearance only</label><label><input type="radio" name="q6" value="b"> Communicate page structure and meaning</label><label><input type="radio" name="q6" value="c"> Connect directly to a database</label><label><input type="radio" name="q6" value="d"> Encrypt data</label><p class="question-score" aria-live="polite"></p></fieldset><fieldset class="question" data-question="q7"><legend>7. What is a non-semantic element used for?</legend><label><input type="radio" name="q7" value="a"> A general container for grouping or styling</label><label><input type="radio" name="q7" value="b"> Database storage</label><label><input type="radio" name="q7" value="c"> Encryption</label><label><input type="radio" name="q7" value="d"> Server hosting</label><p class="question-score" aria-live="polite"></p></fieldset><fieldset class="question" data-question="q8"><legend>8. What is HTML primarily useful for?</legend><label><input type="radio" name="q8" value="a"> Database security</label><label><input type="radio" name="q8" value="b"> Animations only</label><label><input type="radio" name="q8" value="c"> Structuring meaningful web content</label><label><input type="radio" name="q8" value="d"> User authentication</label><p class="question-score" aria-live="polite"></p></fieldset><fieldset class="question" data-question="q9"><legend>9. What is CSS primarily useful for?</legend><label><input type="radio" name="q9" value="a"> Submitting forms to a server</label><label><input type="radio" name="q9" value="b"> Storing cookies</label><label><input type="radio" name="q9" value="c"> Styling and laying out web content</label><label><input type="radio" name="q9" value="d"> Creating databases</label><p class="question-score" aria-live="polite"></p></fieldset><fieldset class="question" data-question="q10"><legend>10. Which technologies structure and style a webpage? Select all correct answers.</legend><label><input type="checkbox" name="q10" value="python"> Python</label><label><input type="checkbox" name="q10" value="html"> HTML</label><label><input type="checkbox" name="q10" value="javascript"> JavaScript</label><label><input type="checkbox" name="q10" value="css"> CSS</label><p class="question-score" aria-live="polite"></p></fieldset><div class="actions"><button class="primary" type="submit">Submit Quiz</button><button class="secondary" type="reset">Reset Quiz</button></div></form><div id="result" class="result" role="status" aria-live="polite"></div></section></main><footer><p>This website is a class project for Intro to Web Development.</p><a href="https://ksuweb.github.io/IT3203/">Class Website</a></footer><script src="site.js"></script><script src="quizzes.js"></script></body></html>
+<html>
+    <style>
+        body{
+            background-image: url("https://www.hp.com/content/dam/sites/worldwide/tech-takes/us-en/software/best/best-coding-programs/5_Best_Coding_Programs_for_Aspiring_Programmers1650304687858345.jpg");
+            background-size: cover;
+            background-attachment: fixed;
+            padding: 32px;
+        }
+        .quiz-container {
+            background: grey;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+        }
+        .question {
+            margin-bottom: 20px;
+        }
+        .question p {
+        font-weight: bold;
+        color: aquamarine;
+        }
+        label {
+            display: block;
+            margin: 8px 0;
+            cursor: pointer;
+            color: aquamarine;
+        }
+        .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 1000; /* Keeps the bar above other page elements */
+      background-color: #222;
+      padding: 15px 20px;
+      display: flex;
+      gap: 20px;
+    }
+    a{
+        background-color:  black;
+        padding: 10px;
+        text-decoration: none;
+        padding: 10px;
+        border: 2px solid black;
+        border-radius: 50px 50px 50px 50px;
+        cursor: pointer;
+    }
+    a:hover{
+        background-color: black;
+        color: red;
+        font-weight: bold;
+        padding: 10px;
+    }
+    </style>
+    <!-- Changing the name of the tab-->
+    <head><title>Self-assessment Quiz</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="tryme.css"></head>
+    <!-- Inserting the quiz content for the page-->
+     <body>
+        <nav class="navbar" style="background-color: black;">
+        <h3 style="color: aquamarine;">Main Menu</h3>
+        <a href="homepage1.html"> &#127968 Home</a>
+        <a href="keyterms.html"> &#128273 Key Terms</a>
+        <a href="topic1.html"> &#128241 HTML</a>
+        <a href="topic2.html"> &#129668 CSS</a>
+        <a href="References.html"> &#128218 Referneces and Resources</a>
+        <a href="about.html">  &#129335 About </a>
+        <a href="quiz.html">  &#129300 Quiz </a>
+    </nav>  
+        <div class="quiz-container">
+            <h2 style="color: aquamarine;">Self-assessment Quiz</h2>
+            <form id="quizForm">
+                <div id="timer" style="color: aquamarine;font-weight: bold; font-size:xx-large;">10:00</div>
+        <div class="question">
+      <p>1. What does HTML stand for?</p>
+      <label><input type="radio" name="q1" value="a">A. Hyper Text Markup Language</label>
+      <label><input type="radio" name="q1" value="b">B. High Tech Modern Language</label>
+      <label><input type="radio" name="q1" value="c">C. Hyperlink and Text Management Language</label>
+      <label><input type="radio" name="q1" value="d">D. Hack Transfer Mobile Link</label>
+       </div>
+       <div class="question">
+      <p>2. What is the definition of Metadata?</p>
+      <label><input type="radio" name="q2" value="a">A. A secret code or password used to encrypt and
+         protect a digital file</label>
+      <label><input type="radio" name="q2" value="b">B. The physical storage device or server where a file 
+        is physically saved</label>
+      <label><input type="radio" name="q2" value="c">C. This is data about data, and in this context provides information
+        <br>&emsp;&emsp;&nbsp;&nbsp;embedded within a webpage's code</label>
+      <label><input type="radio" name="q2" value="d">D. Data that complicates and restricts the 
+        organization of information<br>&emsp;&emsp;&nbsp;&nbsp;by adding unnecessary noise</label>
+       </div>
+       <div class="question">
+      <p>3. How does id attribute differ from the class attribute?</p>
+      <label><input type="radio" name="q3" value="a">A. the id attribute is strictly unique to one element per page.</label>
+      <label><input type="radio" name="q3" value="b">B. the class attribute is strictly unique to one element per page.</label>
+      <label><input type="radio" name="q3" value="c">C. the id attribute is applicable to multiple pages.</label>
+      <label><input type="radio" name="q3" value="d">D. the id attribute is has lower priority in CSS Specificity.</label>
+       </div>
+       <div class="question">
+        <p>4. Fill in the blank.</p>
+        <p style="font-weight: lighter;">By human anaology,</p>
+        <p style="font-weight: lighter;">
+        the HTML coding acts as the <input type="text" id="q4" placeholder="Type Answer"> of the human body.
+        </p>
+       </div>
+       <div class="question">
+        <p>5. Fill in the blank.</p>
+        <p style="font-weight: lighter;">By human anaology,</p>
+        <p style="font-weight: lighter;">
+        the CSS coding acts as the <input type="text" id="q5" placeholder="Type Answer"> of the human body.
+        </p>
+       </div>
+       <div class="question">
+      <p>6. What is the purpose of Semantics?</p>
+      <label><input type="radio" name="q6" value="a">A. To control the visual appearance of text.</label>
+      <label><input type="radio" name="q6" value="b">B. To help screen readers understand page structure.</label>
+      <label><input type="radio" name="q6" value="c">C. To connect HTML directly to a database.</label>
+      <label><input type="radio" name="q6" value="d">D. To encrypt sensitive user data.</label>
+       </div>
+       <div class="question">
+      <p>7. What is the purpose of Non-Semantics?</p>
+      <label><input type="radio" name="q7" value="a">A. To help screen readers understand page structure./label>
+      <label><input type="radio" name="q7" value="b">B. To store database records and handle server requests.</label>
+      <label><input type="radio" name="q7" value="c">C. To add interactive behavior and logic to a webpage.</label>
+      <label><input type="radio" name="q7" value="d">D. Hack Transfer Mobile Link.</label>
+       </div>
+       <div class="question">
+      <p>8. What is HTML useful for?</p>
+      <label><input type="radio" name="q8" value="a">A. Performing mathematical calculations and logic. </label>
+      <label><input type="radio" name="q8" value="b">B. Creating complex visual layouts and animations.</label>
+      <label><input type="radio" name="q8" value="c">C. Well-structured HTML benefits assistive technologies<br>&emsp;&emsp;&nbsp;&nbsp;
+        allowing users with disabilities 
+                to interact with the content effectively.</label>
+      <label><input type="radio" name="q8" value="d">D. Handling user authentication and security.</label>
+       </div>
+       <div class="question">
+      <p>9. What is CSS useful for?</p>
+      <label><input type="radio" name="q9" value="a">A. Handling form submissions.</label>
+      <label><input type="radio" name="q9" value="b">B. Storing user sessions or cookies.</label>
+      <label><input type="radio" name="q9" value="c">C. Simplify website development by providing reusable<br>&emsp;&emsp;&nbsp;classes that reduce the need for customized styling.</label>
+      <label><input type="radio" name="q9" value="d">D. Fetching data from an API.</label>
+       </div>
+       <div class="question">
+        <p style="font-weight: bold;">10. Which of the following are used to structure and style a webpage? (Select all that apply)</p>
+
+  <fieldset>
+    <label>
+      <input type="checkbox" name="q10" value="python">
+      Python
+    </label><br>
+
+    <label>
+      <input type="checkbox" name="q10" value="html">
+      HTML
+    </label><br>
+
+    <label>
+      <input type="checkbox" name="q10" value="javascript">
+      JavaScript
+    </label><br>
+
+    <label>
+      <input type="checkbox" name="q10" value="css">
+      CSS
+    </label><br>
+  </fieldset>
+       </div>
+    <button type="button" onclick="gradeQuiz()" style="color: aquamarine; background-color: black;">Submit Quiz</button>
+    <button type="reset" style="color: aquamarine; background-color: black;">Clear Answers</button>
+    </form>
+    <div id="result" style="color: aquamarine; font-weight: bold;"></div>
+    <div id="answers" style="color: aquamarine; font-weight: bold;"></div>
+    
+</div>
+        <!-- Here is the javascript coding for the quiz-->
+    <script src = "quizzes.js"></script>
+     </body>
+</html>

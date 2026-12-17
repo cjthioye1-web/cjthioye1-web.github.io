@@ -1,1 +1,80 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="Student research project about HTML, CSS, responsive design, and accessibility."><title>HTML Research</title><link rel="stylesheet" href="tryme.css"></head><body><nav class="navbar" aria-label="Main navigation"><a class="brand" href="homepage1.html">Web Design Research</a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-menu">Menu</button><div id="main-menu" class="nav-links"><a href="homepage1.html">Home</a><a href="keyterms.html">Key Terms</a><a href="topic1.html">HTML</a><a href="topic2.html">CSS</a><a href="References.html">Resources</a><a href="about.html">About</a><a href="quiz.html">Quiz</a></div></nav><main class="container"><h1>HTML: Structure and Meaning</h1><section class="card"><h2>Semantic structure</h2><p>HTML provides the document structure. Semantic elements give content meaning, making pages easier to maintain and helping assistive technology interpret landmarks and relationships.</p><h2>Accessibility</h2><p>Useful practices include logical headings, descriptive link text, labels connected to form controls, alternative text for meaningful images, and native buttons for actions.</p><h2>Forms</h2><p>Radio buttons suit one answer, checkboxes suit multiple answers, and text fields accept short responses. Shared names group related options, while labels increase the clickable area.</p></section></main><footer><p>This website is a class project for Intro to Web Development.</p><a href="https://ksuweb.github.io/IT3203/">Class Website</a></footer><script src="site.js"></script></body></html>
+<!DOCTYPE html>
+html>
+     <!--  Creating the style for the elements of the page -->
+    <style>
+        body{
+            background-image: url("https://www.hp.com/content/dam/sites/worldwide/tech-takes/us-en/software/best/best-coding-programs/5_Best_Coding_Programs_for_Aspiring_Programmers1650304687858345.jpg");
+            background-size: cover;
+            background-attachment: fixed;
+            padding: 32px;
+        }
+         .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 1000; /* Keeps the bar above other page elements */
+      background-color: #222;
+      padding: 15px 20px;
+      display: flex;
+      gap: 20px;
+    }
+        a{
+        background-color:  black;
+        padding: 10px;
+        text-decoration: none;
+        padding: 10px;
+        border: 2px solid black;
+        border-radius: 50px 50px 50px 0;
+        cursor: pointer;
+    }
+    a:hover{
+        background-color: black;
+        color: red;
+        font-weight: bold;
+        padding: 10px;
+    }
+        p {
+        background-color: blanchedalmond;
+        border: 2px solid black;
+        border-radius: 25px 25px 25px 25px;
+        padding: 10px;
+    }
+    </style>
+    <!-- Changing the name of the tab-->
+    <head><title>HTML</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="tryme.css"></head>
+    <!-- Inserting the content for the page-->
+    <body>
+         <nav class="navbar" style="background-color: black;">
+        <h3 style="color: aquamarine;">Main Menu</h3>
+        <a href="homepage1.html"> &#127968 Home</a>
+        <a href="keyterms.html"> &#128273 Key Terms</a>
+        <a href="topic1.html"> &#128241 HTML</a>
+        <a href="topic2.html"> &#129668 CSS</a>
+        <a href="References.html"> &#128218 Referneces and Resources</a>
+        <a href="about.html">  &#129335 About </a>
+        <a href="quiz.html">  &#129300 Quiz </a>
+    </nav>  
+        <h2 style="color: white;">HTML</h2>  
+        <p>Their importance of semantic markup, where HTML5 elements should provide clear structure 
+            and meaning to content making it easier to understand and navigate. Tags like &lt;Header&gt;, &lt;NAV&gt;, &lt;Main&gt;, and &lt;Footer&gt; 
+                help organize the information. I also learned that the right nesting of the tags can improve maintenance of the website, 
+                making sure the code remains clean, readable and easy to update. Understanding the importance of accessibility 
+                was another take away. Well-structured HTML benefits assistive technologies allowing users with disabilities 
+                to interact with the content effectively. Finally, I see how HTML forms the foundation for responsive design,
+                 by supporting flexible layouts they when combined with CSS adapt seamlessly to different types of devices and screen sizes.
+             <br><br>
+           it is akin to providing the skeleton to a human body.
+
+        </p>
+      <nav style="background-color: powderblue; padding: 20px;">
+        <h3>Main Menu</h3>
+        <a href="homepage1.html"> &#127968 Home</a>
+        <a href="keyterms.html"> &#128273 Key Terms</a>
+        <a href="topic1.html"> &#128241 HTML</a>
+        <a href="topic2.html"> &#129668 CSS</a>
+        <a href="References.html"> &#128218 Referneces and Resources</a>
+        <a href="about.html">  &#129335 About </a>
+          <a href="quiz.html">  &#129300 Quiz </a>
+    </nav>  
+    </body>
+</html>

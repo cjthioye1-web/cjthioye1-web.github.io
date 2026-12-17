@@ -1,1 +1,117 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="Student research project about HTML, CSS, responsive design, and accessibility."><title>HTML and CSS Research</title><link rel="stylesheet" href="tryme.css"></head><body><nav class="navbar" aria-label="Main navigation"><a class="brand" href="homepage1.html">Web Design Research</a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-menu">Menu</button><div id="main-menu" class="nav-links"><a href="homepage1.html">Home</a><a href="keyterms.html">Key Terms</a><a href="topic1.html">HTML</a><a href="topic2.html">CSS</a><a href="References.html">Resources</a><a href="about.html">About</a><a href="quiz.html">Quiz</a></div></nav><main class="container"><section class="hero"><h1>Research on HTML and CSS</h1><p>This project examines how semantic HTML, reusable CSS, responsive layouts, accessibility, and JavaScript work together to create a clear and usable website.</p></section><section class="grid"><article class="card"><h2>Research focus</h2><p>HTML supplies meaningful structure. CSS controls presentation and layout. JavaScript adds behavior, including quiz grading, feedback, timing, and reset functions.</p></article><article class="card"><h2>Design approach</h2><p>The site uses one shared stylesheet, a consistent menu, flexible grids, readable contrast, mobile breakpoints, and form labels. The same navigation appears on every page.</p></article></section><section class="card"><h2>What I learned</h2><p>Responsive design is more than shrinking content. Navigation must remain usable, images must scale, text must stay readable, and interactive controls must work with keyboards and small screens. Semantic elements such as header, nav, main, section, and footer improve organization and accessibility.</p></section></main><footer><p>This website is a class project for Intro to Web Development.</p><a href="https://ksuweb.github.io/IT3203/">Class Website</a></footer><script src="site.js"></script></body></html>
+<!DOCTYPE html>
+<html>
+     <!--  Creating the style for the elements of the page -->
+    <style>
+        body{
+            background-image: url("https://www.hp.com/content/dam/sites/worldwide/tech-takes/us-en/software/best/best-coding-programs/5_Best_Coding_Programs_for_Aspiring_Programmers1650304687858345.jpg");
+            background-size: cover;
+            background-attachment: fixed;
+            padding: 32px;
+        }
+        a{
+        background-color:  black;
+        padding: 10px;
+        text-decoration: none;
+        padding: 10px;
+        border: 2px solid black;
+        border-radius: 50px 50px 50px 0;
+        cursor: pointer;
+    }
+    a:hover{
+        background-color: black;
+        color: red;
+        font-weight: bold;
+        padding: 10px;
+    }
+    p {
+        background-color: blanchedalmond;
+        border: 2px solid black;
+        border-radius: 25px 25px 25px 25px;
+        padding: 10px;
+    }
+    .special {
+        all: revert;
+        background-color: black;
+        color: white;
+    }
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 1000; /* Keeps the bar above other page elements */
+      background-color: #222;
+      padding: 15px 20px;
+      display: flex;
+      gap: 20px;
+    }
+    footer {
+        margin-bottom: 40px;
+        background-color: #000;
+    }
+    .grid-container {
+  display: grid;
+  grid-template-areas:
+       'navbar'
+    'h2'
+    'img'
+    'p'
+    'footer'
+    'nav';
+  background-color: transparent;
+  gap: 10px;  
+         @media (min-width: 600px) {
+  .navbar {grid-area 1/ span 3;}
+  .h2 {grid-area: 2 / span 3;}
+  .img {grid-area: 3 / span 3;}
+  .p {grid-area: 4 / span 2;}
+  .footer {grid-area: 4 / span 1;}
+  .nav {grid-area 5/ span 3;}
+}
+}     
+    </style>
+    <!-- Changing the name of the tab-->
+   <head> <title> Homepage </title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="tryme.css">
+   </head>
+   <!-- Inserting the content for the page-->
+    <body>
+         <div class="grid-container">
+         <nav class="navbar" style="background-color: black;">
+        <h3 style="color: aquamarine;">Main Menu</h3>
+        <a href="homepage1.html"> &#127968 Home</a>
+        <a href="keyterms.html"> &#128273 Key Terms</a>
+        <a href="topic1.html"> &#128241 HTML</a>
+        <a href="topic2.html"> &#129668 CSS</a>
+        <a href="References.html"> &#128218 Referneces and Resources</a>
+        <a href="about.html">  &#129335 About </a>
+        <a href="quiz.html">  &#129300 Quiz </a>
+    </nav>  
+         
+      <h2 style="color: white;">Research on HTML and CSS</h2>
+      <img style ="background-color: darkgreen;" src="https://miro.medium.com/1*lJ32Bl-lHWmNMUSiSq17gQ.png" width="300" height="200">  
+      <p> The purpose of this project is to analyze the website HTML structures, the content and CSS responsive design and development 
+        of the W3.CSS CV website. The W3.CSS CV template is a professional resume website designed to represent a person's qualifications, 
+        skills, education, and work experience. Areas evaluated are HTML structure, CSS implementation, design, visual effects, and user 
+        interface design. The web page design focuses on simplicity and readability while having a professional appearance and easy-to-follow 
+        for employers and recruiters. What was learned will be shared as part of the final analysis.
+ </p>
+      <footer style="color: aliceblue; font-size: 20px;">
+        This website is a class project 
+          
+        <nav>
+            <a class = "special" href="https://ksuweb.github.io/IT3203/">Class Website</a>
+        </nav>
+      </footer>
+               </div>
+      <nav style="background-color: powderblue; padding: 20px;">
+        <h3>Main Menu</h3>
+        <a href="homepage1.html"> &#127968 Home</a>
+        <a href="keyterms.html"> &#128273 Key Terms</a>
+        <a href="topic1.html"> &#128241 HTML</a>
+        <a href="topic2.html"> &#129668 CSS</a>
+        <a href="References.html"> &#128218 Referneces and Resources</a>
+        <a href="about.html">  &#129335 About </a>
+           <a href="quiz.html">  &#129300 Quiz </a>
+    </nav>  
+    </body>
+</html>
